@@ -334,3 +334,7 @@ uv run pytest
 uv run ruff check . && uv run ruff format --check .
 uv run mypy --strict src tests
 ```
+
+## License
+
+MIT, see [LICENSE](LICENSE).

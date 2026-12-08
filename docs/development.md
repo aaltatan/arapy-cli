@@ -63,3 +63,7 @@ run.
 
 Push a `v*` tag. The release workflow builds the package, publishes it to PyPI with
 trusted publishing, and creates a GitHub release.
+
+## License
+
+MIT, see [LICENSE](https://github.com/aaltatan/arapy-cli/blob/main/LICENSE).
